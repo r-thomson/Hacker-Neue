@@ -21,7 +21,7 @@
 		"@tsconfig/node-lts": "24.0.1",
 		"@tsconfig/svelte": "5.0.8",
 		"date-fns": "4.4.0",
-		"firebase": "12.19.0",
+		"firebase": "13.5.1",
 		"svelte": "5.57.1",
 		"vite": "8.3.4"
 	},
